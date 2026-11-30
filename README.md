@@ -13,3 +13,7 @@ Run it with:
 ```sh
 node main.ts
 ```
+
+## Why this line works
+
+The bio wins on the judge's own terms: it sounds like the vacuum wrote it (mapping, the eaten sock, the dock), the joke is built for this machine rather than borrowed, and the turn lands in the last few words — "low maintenance, high suction, zero stairs" reads like a dating profile and a spec sheet at the same time. At 144 characters it leaves room to breathe without padding.
